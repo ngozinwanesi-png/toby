@@ -1,0 +1,38 @@
+.class{
+    color: red;
+    font-size: 40px;
+    font-style: italic;
+    border:5px orange solid;
+    border-radius: 10px;
+    width: 120px;
+    height: 50px;
+    
+}
+
+body{
+    display: flex;
+    gap: 90px;
+}
+@media (max-width:480px) {}
+    body{
+        flex-direction: column;
+    }
+    .class{
+        color: blue;
+        border-radius: 100px;
+    }
+    .cool{
+        flex-direction: column;
+        background-color: aqua;
+        color: orangered;
+    }
+    
+
+
+
+    
+    
+
+   
+
+   

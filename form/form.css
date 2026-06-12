@@ -1,0 +1,40 @@
+.name{
+    display: flex;
+    margin-top: 60px;
+    justify-content: center;
+}
+   
+
+.love{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border: 10px lightgreen solid;
+    padding: 20px;
+    border-radius: 40px;
+}
+
+
+
+.art{ 
+    display: flex;
+    
+
+}
+
+
+
+input{ 
+    border: none;
+    border-bottom: green 2px solid;
+
+}
+
+
+.cat{
+    border: 2px lightgreen solid;
+    background-color: green;
+    color: white;
+    border-radius: 40px;
+}
